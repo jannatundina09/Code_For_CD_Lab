@@ -1,0 +1,9 @@
+
+
+int main(
+
+cout << "Error opening file!" << endl; //fyt7t
+    
+    
+    return 0;
+}

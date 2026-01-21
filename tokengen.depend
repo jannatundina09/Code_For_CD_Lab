@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1762790202 source:d:\compiler project\tokengen\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
